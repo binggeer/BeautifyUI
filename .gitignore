@@ -1,0 +1,114 @@
+# 由 Git 备份工具自动创建 — 通用忽略规则（可按项目自行增删）
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+.Python
+*.egg
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+.installed.cfg
+.venv/
+venv/
+env/
+ENV/
+
+# --- Node.js / 前端 ---
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnpm-store/
+dist/
+.nuxt/
+.next/
+out/
+.parcel-cache/
+.vite/
+
+# --- Java / Kotlin / Android ---
+target/
+.gradle/
+build/
+*.class
+*.jar
+*.war
+.local.properties
+
+# --- C# / .NET ---
+bin/
+obj/
+*.user
+*.suo
+.vs/
+
+# --- Go ---
+vendor/
+
+# --- Rust ---
+target/
+
+# --- IDE / 编辑器 ---
+.idea/
+.vscode/
+*.code-workspace
+*.sublime-project
+*.sublime-workspace
+.project
+.classpath
+.settings/
+
+# --- 环境与密钥（勿提交）---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+secrets.json
+credentials.json
+config.local.*
+*.local
+
+# --- 日志 / 缓存 / 测试产物 ---
+*.log
+logs/
+.cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+htmlcov/
+.coverage
+coverage/
+.tox/
+.hypothesis/
+nosetests.xml
+coverage.xml
+
+# --- 构建与打包 ---
+build/
+dist/
+*.spec.bak
+*.msi
+*.exe
+
+# --- Cursor / 本地工具目录 ---
+.cursor/
+
+# --- 系统文件 ---
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+*.swp
+*~
+
+# 指定忽略
+.DLL声明.txt
+.常量.txt
+程序集_BeautifyUI.txt
+窗口程序集_启动窗口.txt

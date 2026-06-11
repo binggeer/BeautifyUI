@@ -1,0 +1,4 @@
+LIBRARY BeautifyUI
+EXPORTS
+    Beautify_MsgBox
+    Beautify_InputBox
